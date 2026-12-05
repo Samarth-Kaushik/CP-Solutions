@@ -7,7 +7,6 @@ private:
 public:
     string resultingString(string s) {
         string ans;
-        // ans.reserve(s.size());
         for (char c : s) {
             if (!ans.empty() && isConsecutive(ans.back(), c)) {
                 ans.pop_back();
